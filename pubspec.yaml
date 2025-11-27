@@ -1,0 +1,59 @@
+name: spotifyapp
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/Google.png
+    - assets/images/Facebook.png
+    - assets/images/adil.png
+    - assets/images/Ed Sheeran.png
+    - assets/images/Justin Bieber.png
+    - assets/images/believer.png
+    - assets/images/Harley in hawaii.png
+    - assets/images/i4.png
+    - assets/images/i5.png
+    - assets/images/E9.png
+    - assets/images/E8.png
+    - assets/images/E7.png
+    - assets/images/E5.png
+    - assets/images/E4.png
+    - assets/images/ari.jpg
+    - assets/images/arii.png
+    - assets/images/ed.png
+    - assets/images/greenlogo.png
+    - assets/images/recc.png
+    - assets/images/heart.png
+    - assets/images/play.png
+    - assets/images/be.png
+    - assets/images/letme.png
+    - assets/images/ignite.png
+    - assets/images/takitaki.png
+    - assets/images/spotify.jpg
+    - assets/images/
+
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat/static/Montserrat-Regular.ttf
+        - asset: assets/fonts/Montserrat/static/Montserrat-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Montserrat/static/Montserrat-Italic.ttf
+          style: italic
